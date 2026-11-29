@@ -1,0 +1,6 @@
+{
+  "name": "UniCareer AI",
+  "description": "University Student Career Counselling Agent for personalized career discovery, skill gap analysis, career roadmaps, CV assistance, and interview preparation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
